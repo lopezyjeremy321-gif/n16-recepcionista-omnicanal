@@ -5,7 +5,7 @@
 - [x] Crear los productos en Creem (`negocio/CREEM-PRODUCTOS.md`). — **Hecho 2026-12-02**: 4 productos en Creem (modo live), botones en la sección «Contratar / Buy» de la página (`negocio/creem-links.json`).
 - [ ] Aprobar la prospección y elegir los primeros 20 negocios para `CRM.csv` (contratistas FL/TX, clínicas de Puerto Plata/Santo Domingo, inmobiliarias de Punta Cana/Las Terrenas). Nada se envía sin su OK; nunca SMS/WhatsApp en frío.
 - [ ] Publicar los textos de Upwork/Contra (`negocio/TEXTOS-PLATAFORMAS.md`).
-- [ ] Desde PP17 (sin tocarlo desde aquí): números de prueba de WhatsApp Cloud API y Twilio a nombre de Jeremy para una demo en teléfono real; conectar Cal.com; comando BORRAR/DELETE para solicitudes de datos (lo promete el aviso de `LEY-172-13-DATOS.md`); corregir el plural «cards» del set de control.
+- [ ] Desde PP17 (sin tocarlo desde aquí): números de prueba de WhatsApp Cloud API y Twilio a nombre de Jeremy para una demo en teléfono real; conectar Cal.com. (Hecho en PP17 el 2026-12-02: comando BORRAR/DELETE que promete el aviso de `LEY-172-13-DATOS.md` y plural «cards». Nuevo control 2: 86,7 %; sus fallos están en PENDIENTES de PP17.)
 - [ ] Comprobar las APIs de Jobber, Housecall Pro y ServiceTitan antes de ofrecer integración con software de servicio de campo.
 - [ ] Sustituir los supuestos de la calculadora por cifras de los primeros clientes (con permiso) cuando existan.
 - [ ] KPI a 90 días: 1 piloto pagado; si no, revisar segmento y oferta.
