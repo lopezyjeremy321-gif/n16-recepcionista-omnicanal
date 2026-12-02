@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "WhatsApp + SMS receptionist · Essential setup · 50% deposit",
+    "precio": 300,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_7El6KxByhjQDJVsqvFl6rz"
+  },
+  {
+    "nombre": "WhatsApp + SMS receptionist · Complete setup · 50% deposit",
+    "precio": 600,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_41aaurTKqS3TxToE3nGW6A"
+  },
+  {
+    "nombre": "WhatsApp + SMS receptionist · Essential monthly",
+    "precio": 199,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_4sAGvtivXAepF6It924LmL"
+  },
+  {
+    "nombre": "WhatsApp + SMS receptionist · Complete monthly",
+    "precio": 299,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_3Irc6V2qlXGF9KMuTRjDoM"
+  }
+]

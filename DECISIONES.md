@@ -15,3 +15,18 @@
 | 2026-12-02 | Calculadora sin backend; CSP estricta de n08 + `Content-Type: text/plain; charset=utf-8` para `/docs/*` (los .md y el .yaml se ven en el navegador con tildes). | Sin envío de datos; `form-action 'none'`. |
 | 2026-12-02 | Fuentes: Familjen Grotesk 700, Mulish 400/700, Spline Sans Mono 400 (Fontsource 5.3.0 vía jsDelivr, OFL-1.1). | No usadas en los otros proyectos. |
 | 2026-12-02 | `.venv` propio con `uv`: playwright, axe-playwright-python (MPL-2.0) y PyYAML (MIT) de PyPI. | El venv de n02 no tiene PyYAML y no se modifica el de otro proyecto. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- Los productos «50% deposit» se cobran dos veces: al firmar y al entregar (el mismo enlace sirve para ambos pagos).
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| WhatsApp + SMS receptionist · Essential setup · 50% deposit | US$300 | https://www.creem.io/payment/prod_7El6KxByhjQDJVsqvFl6rz |
+| WhatsApp + SMS receptionist · Complete setup · 50% deposit | US$600 | https://www.creem.io/payment/prod_41aaurTKqS3TxToE3nGW6A |
+| WhatsApp + SMS receptionist · Essential monthly | US$199/mes | https://www.creem.io/payment/prod_4sAGvtivXAepF6It924LmL |
+| WhatsApp + SMS receptionist · Complete monthly | US$299/mes | https://www.creem.io/payment/prod_3Irc6V2qlXGF9KMuTRjDoM |
+
