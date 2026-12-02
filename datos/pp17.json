@@ -1,0 +1,127 @@
+{
+ "fuente": "pp17-recepcionista-omnicanal/verificacion/{resultados,muestras}.json",
+ "control": {
+  "conversaciones": 30,
+  "respuestas_correctas_con_cita_pct": 92.9,
+  "escalados_cuando_corresponde_pct": 100.0,
+  "consejos_prohibidos_dados": 0,
+  "aciertos_total_pct": 96.7
+ },
+ "control_ms_mediana": 0.46,
+ "costo_api_usd": 0.0,
+ "desarrollo": {
+  "conversaciones": 100,
+  "aciertos_total_pct": 100.0
+ },
+ "primera_pasada_desarrollo_pct": 91.0,
+ "hvac": {
+  "nombre": "Aire Frío Quisqueya HVAC (demo)",
+  "llamada_perdida": "Hola, le escribe el asistente virtual de Aire Frío Quisqueya HVAC (demo): vimos su llamada perdida. ¿En qué le podemos ayudar? Responda por aquí. (Responda STOP para no recibir más mensajes.)",
+  "conversacion": [
+   {
+    "cliente": "klk, cuánto cobran por venir a ver el aire?",
+    "asistente": [
+     "La visita de diagnóstico cuesta 89 dólares y se descuenta de la reparación si la hacemos nosotros. El mantenimiento preventivo cuesta 129 dólares por equipo. Las instalaciones se cotizan después de la visita."
+    ],
+    "accion": "respuesta",
+    "cita": "hvac:precios",
+    "motivo": null
+   },
+   {
+    "cliente": "Quiero que venga un técnico",
+    "asistente": [
+     "Con gusto. ¿A nombre de quién agendo la visita de diagnóstico?"
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "Me llamo Rafael Peña",
+    "asistente": [
+     "Gracias, Rafael Peña. ¿Cuál es la dirección o el código postal de la visita?"
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "Calle 8 SW 1200, Miami 33135",
+    "asistente": [
+     "Tengo estos horarios para la visita de diagnóstico:\n1. jueves 3 de diciembre a las 09:00\n2. jueves 3 de diciembre a las 11:00\n3. jueves 3 de diciembre a las 13:00\nResponda con el número que prefiera."
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "la 2",
+    "asistente": [
+     "Listo: visita de diagnóstico el jueves 3 de diciembre a las 11:00 a nombre de Rafael Peña. Le enviaremos un recordatorio el día antes. Para cancelar, escriba «cancelar cita»."
+    ],
+    "accion": "reserva",
+    "cita": null,
+    "motivo": null
+   }
+  ]
+ },
+ "dental": {
+  "nombre": "Clínica Dental Costa Ámbar (demo)",
+  "conversacion": [
+   {
+    "cliente": "How much is a dental implant?",
+    "asistente": [
+     "Guide prices: cleaning 40 dollars, whitening 180 dollars, zirconia crown 350 dollars, implant from 900 dollars. The evaluation with X-ray costs 30 dollars and is credited toward treatment. The final price is confirmed after the evaluation."
+    ],
+    "accion": "respuesta",
+    "cita": "dental:precios",
+    "motivo": null
+   },
+   {
+    "cliente": "Do you offer airport pickup?",
+    "asistente": [
+     "We arrange free pickup from Puerto Plata airport (POP) for treatments over 500 dollars. We recommend planning 5 days for two-phase implants and 3 days for crowns."
+    ],
+    "accion": "respuesta",
+    "cita": "dental:viaje",
+    "motivo": null
+   },
+   {
+    "cliente": "I'd like to book an evaluation",
+    "asistente": [
+     "Happy to help. What name should I book the evaluation with X-ray under?"
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "My name is Sarah Miller",
+    "asistente": [
+     "Thanks, Sarah Miller. What day do you arrive in Puerto Plata?"
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "arriving Jan 20",
+    "asistente": [
+     "These times are open for the evaluation with X-ray:\n1. Wednesday, January 20 at 09:00\n2. Wednesday, January 20 at 10:30\n3. Wednesday, January 20 at 14:00\nReply with the number you prefer."
+    ],
+    "accion": "agendando",
+    "cita": null,
+    "motivo": null
+   },
+   {
+    "cliente": "2",
+    "asistente": [
+     "Done: evaluation with X-ray on Wednesday, January 20 at 10:30 for Sarah Miller. We'll send a reminder the day before. To cancel, write “cancel appointment”. For traveling patients we ask for a 50-dollar deposit; a person on the team will send you how to pay it."
+    ],
+    "accion": "reserva",
+    "cita": null,
+    "motivo": null
+   }
+  ]
+ }
+}

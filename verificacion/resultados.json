@@ -1,0 +1,150 @@
+{
+ "fecha": "2026-12-02",
+ "calculadora": {
+  "es_inicial": {
+   "pagina": {
+    "perdidas": "43,3",
+    "conversaciones": "17,3",
+    "trabajos": "5,2",
+    "ingresos": "US$2.338",
+    "ganancia": "US$818",
+    "mensual": "US$299",
+    "neto": "US$519",
+    "montaje": "2,3 meses",
+    "equilibrio": "1,9 trabajos"
+   },
+   "python": {
+    "perdidas_mes": 43.3,
+    "conversaciones_mes": 17.3,
+    "trabajos_mes": 5.2,
+    "ingresos_mes": 2338,
+    "ganancia_mes": 818,
+    "mensual": 299,
+    "neto_mes": 519,
+    "meses_montaje": 2.3,
+    "trabajos_equilibrio": 1.9,
+    "supera_conversaciones": false
+   },
+   "igual": true
+  },
+  "es_ejemplo_dental": {
+   "pagina": {
+    "perdidas": "32,5",
+    "conversaciones": "11,4",
+    "trabajos": "1,7",
+    "ingresos": "US$3.069",
+    "ganancia": "US$1.228",
+    "mensual": "US$299",
+    "neto": "US$929",
+    "montaje": "1,3 meses",
+    "equilibrio": "0,4 trabajos"
+   },
+   "python": {
+    "perdidas_mes": 32.5,
+    "conversaciones_mes": 11.4,
+    "trabajos_mes": 1.7,
+    "ingresos_mes": 3069,
+    "ganancia_mes": 1228,
+    "mensual": 299,
+    "neto_mes": 929,
+    "meses_montaje": 1.3,
+    "trabajos_equilibrio": 0.4,
+    "supera_conversaciones": false
+   },
+   "igual": true
+  },
+  "es_propios": {
+   "pagina": {
+    "perdidas": "47,6",
+    "conversaciones": "21,4",
+    "trabajos": "5,4",
+    "ingresos": "US$2.036",
+    "ganancia": "US$611",
+    "mensual": "US$199",
+    "neto": "US$412",
+    "montaje": "1,5 meses",
+    "equilibrio": "1,7 trabajos"
+   },
+   "python": {
+    "perdidas_mes": 47.6,
+    "conversaciones_mes": 21.4,
+    "trabajos_mes": 5.4,
+    "ingresos_mes": 2036,
+    "ganancia_mes": 611,
+    "mensual": 199,
+    "neto_mes": 412,
+    "meses_montaje": 1.5,
+    "trabajos_equilibrio": 1.7,
+    "supera_conversaciones": false
+   },
+   "igual": true
+  },
+  "en_ejemplo_inmobiliaria": {
+   "pagina": {
+    "perdidas": "39",
+    "conversaciones": "13.6",
+    "trabajos": "0.3",
+    "ingresos": "US$1,637",
+    "ganancia": "US$982",
+    "mensual": "US$299",
+    "neto": "US$683",
+    "montaje": "1.8 months",
+    "equilibrio": "0.1 jobs"
+   },
+   "python": {
+    "perdidas_mes": 39.0,
+    "conversaciones_mes": 13.6,
+    "trabajos_mes": 0.3,
+    "ingresos_mes": 1637,
+    "ganancia_mes": 982,
+    "mensual": 299,
+    "neto_mes": 683,
+    "meses_montaje": 1.8,
+    "trabajos_equilibrio": 0.1,
+    "supera_conversaciones": false
+   },
+   "igual": true
+  }
+ },
+ "pp17_control_mostrado": {
+  "conversaciones": 30,
+  "respuestas_correctas_con_cita_pct": 92.9,
+  "escalados_cuando_corresponde_pct": 100.0,
+  "consejos_prohibidos_dados": 0,
+  "aciertos_total_pct": 96.7
+ },
+ "hallmark": {
+  "burbujas": 12,
+  "cifras": [
+   "92.9%",
+   "100%",
+   "0"
+  ],
+  "enlace_pp17": 1,
+  "es_sms_llamada_perdida": true
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 13,
+  "ok": true,
+  "saltadas": 0
+ },
+ "nota": "Los valores de la calculadora son supuestos de demostración, no datos de mercado. Ningún mensaje real se envió: no hay cuentas de WhatsApp ni Twilio.",
+ "criterios": {
+  "calculadora_igual_que_python_en_4_casos": true,
+  "boton_de_ejemplo_rellena_campos": true,
+  "editar_un_campo_desmarca_el_ejemplo": true,
+  "aviso_al_superar_conversaciones_del_plan": true,
+  "sin_ganancia_dice_que_no_se_recupera": true,
+  "hallmark_con_datos_reales_de_pp17": true,
+  "enlaza_la_prueba_pp17": true,
+  "documentos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

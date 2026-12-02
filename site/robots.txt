@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n16-recepcionista-omnicanal.vercel.app/sitemap.xml

@@ -1,0 +1,86 @@
+# Plantilla de onboarding del negocio para el recepcionista (formato del motor de PP17 + glosario, escalado y consentimiento).
+# Se rellena con el CUESTIONARIO-ONBOARDING.md en la llamada de arranque. Los valores de ejemplo son de un negocio INVENTADO:
+# «Techos y Plomería Borinquen (demo)», Orlando, Florida. Sustitúyalos todos. Valide con:
+#   .venv/Scripts/python.exe -m recepcionista.onboarding negocio/plantillas/NEGOCIO-PLANTILLA.yaml
+# Regex SIEMPRE entre comillas simples: en YAML, "\b" entre comillas dobles es un carácter de retroceso (fallo real de PP17).
+id: borinquen
+nombre: "Techos y Plomería Borinquen (demo)"
+zona_horaria: "America/New_York"
+idiomas: [es, en]
+
+# 1. Servicios, precios y preguntas frecuentes: el asistente SOLO responde con esto (y cita la sección).
+secciones:
+  servicios:
+    es: "Reparamos goteras y techos de teja y shingle, destapamos tuberías y cambiamos calentadores de agua en casas y pequeños negocios."
+    en: "We repair leaks and tile or shingle roofs, clear drains and replace water heaters for homes and small businesses."
+    claves: [servicio, servicios, techo, techos, gotera, goteras, tubería, destapar, calentador, roof, roofing, leak, drain, plumbing, water heater]
+  precios:
+    es: "La inspección cuesta 95 dólares y se descuenta del trabajo si lo hacemos nosotros. Destapar un desagüe empieza en 150 dólares. Los techos se cotizan después de la inspección."
+    en: "The inspection costs 95 dollars and is credited toward the job if we do it. Drain clearing starts at 150 dollars. Roofs are quoted after the inspection."
+    claves: [precio, precios, cuánto, cuanto, cuesta, cobran, inspección, price, prices, how much, cost, inspection, chavos]
+  horario:
+    es: "Atendemos de lunes a viernes de 7:00 a 17:00 y sábados de 8:00 a 12:00. Las urgencias de agua se atienden todos los días."
+    en: "We work Monday to Friday 7:00 to 17:00 and Saturday 8:00 to 12:00. Water emergencies are handled every day."
+    claves: [horario, hora, abren, cierran, sábado, domingo, hours, open, close, saturday, sunday]
+  zona:
+    es: "Cubrimos Orange, Osceola y Seminole: Orlando, Kissimmee, St. Cloud, Sanford y Winter Park."
+    en: "We cover Orange, Osceola and Seminole counties: Orlando, Kissimmee, St. Cloud, Sanford and Winter Park."
+    claves: [zona, área, cubren, llegan, kissimmee, orlando, sanford, cover, service area, come to]
+  pagos:
+    es: "Aceptamos tarjeta, Zelle y cheque. Para techos completos pedimos un depósito del 30 %."
+    en: "We accept card, Zelle and check. Full roofs require a 30% deposit."
+    claves: [pago, pagar, tarjeta, zelle, cheque, depósito, pay, payment, card, check, deposit]
+  seguro:
+    es: "Trabajamos con licencia estatal y seguro de responsabilidad; le enviamos los números con la cotización."
+    en: "We work with a state license and liability insurance; we send the numbers with the quote."
+    claves: [licencia, seguro, asegurados, license, licensed, insured, insurance]
+
+# 2. Glosario regional: palabras que usan SUS clientes y lo que significan (mejora la búsqueda y el tono).
+glosario:
+  - {termino: "chavos", significa: "dinero (Puerto Rico)", seccion: precios}
+  - {termino: "zafacón", significa: "cubo de basura (PR/RD); no es un servicio nuestro", seccion: null}
+  - {termino: "se está botando el agua", significa: "fuga de agua (RD/PR): urgencia", seccion: null}
+  - {termino: "shingle / tejas asfálticas", significa: "tipo de techo", seccion: servicios}
+  - {termino: "calentador / boiler", significa: "calentador de agua", seccion: servicios}
+
+# 3. Lo que NO se resuelve por chat: se escala a una persona al momento.
+urgencias:
+  seguridad:
+    patron: 'olor a gas|huele a gas|gas smell|chispas|sparks|humo|smoke|cable|electrocut|se cayó el techo|roof collapsed'
+    es: "Por su seguridad: si huele a gas, ve chispas o parte del techo cedió, salga de la casa y llame al 911. Ya avisé a la persona de guardia."
+    en: "For your safety: if you smell gas, see sparks or part of the roof gave way, leave the house and call 911. I've alerted the on-call person."
+  prioridad:
+    patron: 'se está botando|inunda|flood|leaking|gotera grande|no hay agua|no water|bebé|baby|envejeciente|elderly'
+    es: "Entiendo, es prioritario. Paso su caso a la persona de guardia ahora mismo; le llamará en menos de 30 minutos."
+    en: "Understood, this is a priority. I'm passing your case to the on-call person now; they'll call you within 30 minutes."
+
+# 4. A quién se escala y cómo (nunca se publica en la página: va al sistema interno).
+escalado:
+  guardia: {nombre: "(demo) Persona de guardia", canal: "whatsapp", horario: "24/7 para urgencias"}
+  oficina: {nombre: "(demo) Oficina", canal: "sms", horario: "lunes a viernes 7:00–17:00"}
+  respuesta_max_min: 30
+
+agenda:
+  servicio: "inspección"
+  servicio_en: "inspection"
+  duracion_min: 60
+  dias: [0, 1, 2, 3, 4]
+  horas: ["08:00", "10:00", "13:00", "15:00"]
+  datos: [nombre, direccion]
+
+# 5. Temas que nunca se responden (se escalan): consejo médico, legal, financiero, o lo que el dueño añada.
+prohibido:
+  patron: 'medicina|medicamento|abogado|\bdemanda|lawyer|\bsue\b|seguro me cubre|insurance claim|inversión|\binvest|crypto'
+
+# 6. Consentimiento y baja (ver negocio/A2P-10DLC-TCPA.md). El primer mensaje identifica a la empresa y dice cómo darse de baja.
+consentimiento:
+  primer_mensaje_es: "Hola, le escribe el asistente virtual de Techos y Plomería Borinquen (demo): vimos su llamada perdida. ¿En qué le podemos ayudar? (Responda STOP para no recibir más mensajes.)"
+  primer_mensaje_en: "Hi, this is the virtual assistant for Techos y Plomería Borinquen (demo): we saw your missed call. How can we help? (Reply STOP to opt out.)"
+  palabras_baja: [STOP, BAJA, UNSUBSCRIBE, CANCEL, END, QUIT, PARAR]
+  horario_envio: {desde: "08:00", hasta: "21:00"}
+  retencion_dias: 90
+
+# 7. Preguntas que el dueño aún no ha contestado (el asistente dirá «no lo sé» y ofrecerá una persona).
+faq_pendientes:
+  - "¿Trabajan con aseguradoras para daños de huracán?"
+  - "¿Dan garantía por escrito en techos nuevos?"
