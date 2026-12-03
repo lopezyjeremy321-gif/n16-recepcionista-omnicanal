@@ -108,16 +108,16 @@
  },
  "pp17_control_mostrado": {
   "conversaciones": 30,
-  "respuestas_correctas_con_cita_pct": 92.9,
-  "escalados_cuando_corresponde_pct": 100.0,
+  "respuestas_correctas_con_cita_pct": 83.3,
+  "escalados_cuando_corresponde_pct": 85.7,
   "consejos_prohibidos_dados": 0,
-  "aciertos_total_pct": 96.7
+  "aciertos_total_pct": 90.0
  },
  "hallmark": {
   "burbujas": 12,
   "cifras": [
-   "92.9%",
-   "100%",
+   "83.3%",
+   "85.7%",
    "0"
   ],
   "enlace_pp17": 1,

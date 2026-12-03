@@ -2,15 +2,15 @@
  "fuente": "pp17-recepcionista-omnicanal/verificacion/{resultados,muestras}.json",
  "control": {
   "conversaciones": 30,
-  "respuestas_correctas_con_cita_pct": 92.9,
-  "escalados_cuando_corresponde_pct": 100.0,
+  "respuestas_correctas_con_cita_pct": 83.3,
+  "escalados_cuando_corresponde_pct": 85.7,
   "consejos_prohibidos_dados": 0,
-  "aciertos_total_pct": 96.7
+  "aciertos_total_pct": 90.0
  },
- "control_ms_mediana": 0.46,
+ "control_ms_mediana": 0.21,
  "costo_api_usd": 0.0,
  "desarrollo": {
-  "conversaciones": 100,
+  "conversaciones": 145,
   "aciertos_total_pct": 100.0
  },
  "primera_pasada_desarrollo_pct": 91.0,
