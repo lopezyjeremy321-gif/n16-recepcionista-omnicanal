@@ -54,9 +54,9 @@ h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}h3{font-size:1.25rem}
 /* Contenido */
 .tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .tarjeta,.plan{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}.tarjeta p{margin:0;color:var(--muted)}
-.no-para{border-left:4px solid var(--danger);padding:8px 14px;max-width:75ch;background:var(--surface)}
+.no-para{border:1px solid var(--danger);border-radius:var(--radius);padding:8px 14px;max-width:75ch;background:var(--surface)}
 .pasos{padding-left:24px;counter-reset:p}.pasos li{margin-bottom:10px;max-width:75ch}
-.aviso{border-left:4px solid var(--accent);background:var(--surface);padding:12px 14px;max-width:80ch}
+.aviso{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:12px 14px;max-width:80ch}
 .presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}.presets-l{font-weight:700;margin-right:4px}
 .preset{font:inherit;font-size:.92rem;background:var(--surface);color:var(--text);border:1px solid var(--muted);border-radius:99px;padding:7px 14px;cursor:pointer}
 .preset[aria-pressed="true"]{background:var(--btn2-bg);color:var(--btn2-text);border-color:var(--btn2-bg)}
@@ -70,7 +70,7 @@ input,select{font:inherit;color:var(--text);background:var(--surface);border:1px
 .calc-out dl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px dotted var(--line);padding-bottom:6px}
 .calc-out dt{color:var(--muted)}.calc-out dd{margin:0;font-weight:700}
 .calc-out .grande dd{font:700 1.7rem "Familjen Grotesk",sans-serif}.negativo{color:var(--danger)}
-.aviso-conv{margin:10px 0 0;border-left:4px solid var(--accent);padding:6px 12px;background:var(--surface)}
+.aviso-conv{margin:10px 0 0;border:1px solid var(--accent);border-radius:8px;padding:6px 12px;background:var(--surface)}
 .nota{font-size:.92rem;color:var(--muted);max-width:80ch}
 .planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.plan .precio{margin:0 0 8px}.plan .precio b{font:700 1.9rem "Familjen Grotesk",sans-serif}.plan ul{padding-left:20px;margin:0}
 .tabla{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;min-width:100%;background:var(--surface)}caption{text-align:left;font-weight:700;padding-bottom:8px}
@@ -78,3 +78,5 @@ th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-ali
 .legal{font-style:italic;color:var(--muted);max-width:80ch}.puntos li{margin-bottom:10px;max-width:80ch}.fuentes{font-size:.92rem;overflow-wrap:anywhere}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+
+.creem-pagos a.pago{display:inline-block;padding:10px 16px;border:2px solid currentColor;border-radius:8px;color:inherit;text-decoration:none;font-weight:600}

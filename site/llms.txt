@@ -1,10 +1,10 @@
-# Bilingual WhatsApp and SMS receptionist for contractors
+# WhatsApp and SMS receptionist for contractors
 
-> Missed-call text-back that answers from your price list, books visits and escalates to a person, in Spanish and English. From US$600 setup + US$199/month.
+> Bilingual missed-call text-back: answers from your price list, books visits, escalates to a person. From US$600 setup + US$199/month. Run your numbers.
 
 ## Pages
-- [Bilingual WhatsApp and SMS receptionist for contractors](https://n16-recepcionista-omnicanal.vercel.app/whatsapp-sms-receptionist/): Missed-call text-back that answers from your price list, books visits and escalates to a person, in Spanish and English. From US$600 setup + US$199/month.
-- [Recepcionista de WhatsApp y SMS bilingüe para contratistas](https://n16-recepcionista-omnicanal.vercel.app/es/recepcionista-whatsapp-sms/): Responde llamadas perdidas con sus precios, agenda y pasa urgencias a una persona, en español e inglés. Contratistas y clínicas. Desde US$600 + US$199/mes.
+- [WhatsApp and SMS receptionist for contractors | Jeiperd](https://n16-recepcionista-omnicanal.vercel.app/whatsapp-sms-receptionist/): Bilingual missed-call text-back: answers from your price list, books visits, escalates to a person. From US$600 setup + US$199/month. Run your numbers.
+- [Recepcionista de WhatsApp y SMS para contratistas | Jeiperd](https://n16-recepcionista-omnicanal.vercel.app/es/recepcionista-whatsapp-sms/): Responde llamadas perdidas con sus precios, agenda y pasa urgencias a una persona, en español e inglés. Desde US$600 + US$199/mes. Haga sus números.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

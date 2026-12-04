@@ -64,11 +64,11 @@ def pct(x, es):
 
 
 T = {
-    "en": {"other": RUTAS["es"], "ol": "Español", "title": "Bilingual WhatsApp + SMS receptionist for contractors and DR clinics",
-           "desc": "Missed-call text-back, answers only from your own price list, booking and human escalation, in Spanish and English. For Hispanic contractors in the US and dental tourism and real estate in the Dominican Republic. From US$600 + US$199/month.",
+    "en": {"other": RUTAS["es"], "ol": "Español", "title": "WhatsApp and SMS receptionist for contractors | Jeiperd",
+           "desc": "Bilingual missed-call text-back: answers from your price list, books visits, escalates to a person. From US$600 setup + US$199/month. Run your numbers.",
            "skip": "Skip to content", "tag": "N16 · Omnichannel receptionist",
-           "h1": "The call you couldn't pick up becomes a booked visit, in Spanish or English.",
-           "hero": "When your crew is on a roof or a patient writes at midnight from New York, the assistant replies on WhatsApp or SMS with your own prices and services, books the visit and hands emergencies to a person. It never gives medical, legal or financial advice, and it honors STOP.",
+           "h1": "Bilingual WhatsApp and SMS receptionist for contractors and clinics",
+           "hero": "The call you couldn't pick up becomes a booked visit. When your crew is on a roof or a patient writes at midnight from New York, the assistant replies on WhatsApp or SMS with your own prices and services, books the visit and hands emergencies to a person. It never gives medical, legal or financial advice, and it honors STOP.",
            "cta": "Run your numbers", "cta2": "Book 15 minutes",
            "fono_h": "Recorded from the engine (PP17 demo)", "fono_canal": "WhatsApp", "fono_cita": "source",
            "stats_h": f"Measured on {C['conversaciones']} control conversations never used for tuning (PP17)",
@@ -84,7 +84,7 @@ T = {
                                               "Every month I re-run your test conversations and add the questions it couldn't answer."],
            "prueba": "The technical proof is public: the engine, 145 development conversations and four control sets of 30 (each written before a fix; the published figures come from the latest one, run for the first time after it), signature checks for Meta and Twilio webhooks, and the earlier runs that failed.",
            "prueba_l": "See the PP17 case study", "prueba_r": "Code on GitHub",
-           "calc_h": "Missed calls → revenue calculator", "calc_p": "Every starting value is a demo assumption, not market data. Replace each one with your own numbers; nothing is sent anywhere.",
+           "calc_h": "Calculator: what missed calls cost you", "calc_p": "Every starting value is a demo assumption, not market data. Replace each one with your own numbers; nothing is sent anywhere.",
            "presets": "Start from an example (assumptions)", "sup": "assumption",
            "f": {"contactos_semana": ("Calls and messages per week", "Count a normal week. Assumption until you replace it."),
                  "pct_perdidas": ("% you don't answer in time", "Calls that ring out or messages answered hours later. Assumption."),
@@ -121,11 +121,11 @@ T = {
                                         ("What if it doesn't know?", "It says so and offers a person. Unanswered questions go into the monthly report so you can add the answer."),
                                         ("Does it work with Jobber, Housecall Pro or ServiceTitan?", "Booking works today with Cal.com or Google Calendar. Integration with field-service software depends on each vendor's API; I check it for your account before quoting.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
-    "es": {"other": RUTAS["en"], "ol": "English", "title": "Recepcionista de WhatsApp + SMS en español e inglés para contratistas y clínicas en RD",
-           "desc": "Responde la llamada perdida, contesta solo con su lista de precios, agenda y pasa las urgencias a una persona, en español e inglés. Para contratistas hispanos en EE. UU. y turismo dental e inmobiliario en República Dominicana. Desde US$600 + US$199/mes.",
+    "es": {"other": RUTAS["en"], "ol": "English", "title": "Recepcionista de WhatsApp y SMS para contratistas | Jeiperd",
+           "desc": "Responde llamadas perdidas con sus precios, agenda y pasa urgencias a una persona, en español e inglés. Desde US$600 + US$199/mes. Haga sus números.",
            "skip": "Saltar al contenido", "tag": "N16 · Recepcionista omnicanal",
-           "h1": "La llamada que no pudo contestar se convierte en una cita, en español o en inglés.",
-           "hero": "Cuando su equipo está en un techo o un paciente escribe a medianoche desde Nueva York, el asistente responde por WhatsApp o SMS con sus precios y servicios, agenda la visita y pasa las urgencias a una persona. Nunca da consejo médico, legal ni financiero, y respeta el STOP.",
+           "h1": "Recepcionista de WhatsApp y SMS en español e inglés para contratistas y clínicas",
+           "hero": "La llamada que no pudo contestar se convierte en una cita. Cuando su equipo está en un techo o un paciente escribe a medianoche desde Nueva York, el asistente responde por WhatsApp o SMS con sus precios y servicios, agenda la visita y pasa las urgencias a una persona. Nunca da consejo médico, legal ni financiero, y respeta el STOP.",
            "cta": "Haga sus números", "cta2": "Agenda 15 minutos",
            "fono_h": "Grabado del motor (demo de PP17)", "fono_canal": "SMS", "fono_cita": "fuente",
            "stats_h": f"Medido en {C['conversaciones']} conversaciones de control nunca usadas para ajustar (PP17)",
@@ -141,7 +141,7 @@ T = {
                                                "Cada mes repito sus conversaciones de prueba y añado las preguntas que no supo responder."],
            "prueba": "La prueba técnica es pública: el motor, 145 conversaciones de desarrollo y cuatro sets de control de 30 (cada uno escrito antes de un arreglo; las cifras publicadas son las del último, ejecutado por primera vez después), la verificación de firmas de los webhooks de Meta y Twilio, y las corridas anteriores que fallaron.",
            "prueba_l": "Ver el caso PP17", "prueba_r": "Código en GitHub",
-           "calc_h": "Calculadora: llamadas perdidas → ingresos", "calc_p": "Cada valor inicial es un supuesto de demostración, no un dato de mercado. Cámbielos todos por sus números; no se envía nada a ningún sitio.",
+           "calc_h": "Calculadora: lo que le cuestan las llamadas perdidas", "calc_p": "Cada valor inicial es un supuesto de demostración, no un dato de mercado. Cámbielos todos por sus números; no se envía nada a ningún sitio.",
            "presets": "Empezar desde un ejemplo (supuestos)", "sup": "supuesto",
            "f": {"contactos_semana": ("Llamadas y mensajes por semana", "Cuente una semana normal. Supuesto hasta que ponga el suyo."),
                  "pct_perdidas": ("% que no contesta a tiempo", "Llamadas que nadie toma o mensajes que se responden horas después. Supuesto."),
@@ -265,7 +265,7 @@ def page(lang: str) -> str:
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
 <div class="hero"><div class="hero-txt"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#calc-s">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p>{stats(lang, t)}</div>
+<p class="acciones"><a class="cta" href="#calc-s">{t["cta"]}</a> <a href="{CAL}">{t["cta2"]}</a></p>{stats(lang, t)}</div>
 {burbujas(lang, t)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-para"><h2 id="h-para">{t["para_h"]}</h2><div class="tarjetas">{"".join(f"<div class=\"tarjeta\"><h3>{E(a)}</h3><p>{E(b)}</p></div>" for a, b in t["para"])}</div>

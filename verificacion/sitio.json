@@ -140,6 +140,10 @@
   "/docs/CUESTIONARIO-ONBOARDING.md": true,
   "/docs/plantillas/NEGOCIO-PLANTILLA.yaml": true
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }
